@@ -1,0 +1,9 @@
+################################################################################
+1 REQUEST
+################################################################################
+
+Write a Python program that executes the following: 
+Go to the URL https://www.examtopics.com/exams/github/github-copilot/view/. 
+Click through all pages by clicking on the button "Next Questions". 
+Make a png-screenshot of each page and put it in /Users/cseebold/dev/seeboldo/web_scraping. 
+Install all required libraries and packages by executing uv add.
